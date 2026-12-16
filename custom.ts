@@ -76,7 +76,7 @@ namespace kuznia {
     /**
      * Kapsuła znika, z nieba lecą kowadła; spadnięte kowadła znikają
      */
-    //% block="deszcz kowadeł przez $sekundy s|kowadeł na falę $ile|fal na sekundę $fale"
+    //% block="deszcz kowadeł|czas (sekundy) $sekundy|kowadeł w fali $ile|fal na sekundę $fale"
     //% sekundy.defl=30 ile.defl=8 fale.defl=2
     export function deszcz(sekundy: number, ile: number, fale: number) {
         blocks.fill(AIR, p(-2, 17, -2), p(2, 21, 2), FillOperation.Replace)
@@ -102,6 +102,15 @@ namespace kuznia {
     //% block="gracz przetrwał"
     export function przetrwal(): boolean {
         return zywy
+    }
+
+    /**
+     * Duży napis na środku ekranu
+     */
+    //% block="pokaż napis $tytul|mały napis $podpis"
+    //% tytul.defl="PRZETRWAŁEŚ!" podpis.defl="Mistrz Kuźni"
+    export function napis(tytul: string, podpis: string) {
+        gameplay.title(mobs.target(LOCAL_PLAYER), tytul, podpis)
     }
 
     /**
