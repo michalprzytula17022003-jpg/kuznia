@@ -1,5 +1,5 @@
 {
-    "name": "kuźnia",
+    "name": "kuznia",
     "description": "",
     "dependencies": {
         "core": "*",
@@ -8,7 +8,8 @@
     "files": [
         "main.blocks",
         "main.ts",
-        "README.md"
+        "README.md",
+        "custom.ts"
     ],
     "testFiles": [
         "test.ts"
@@ -19,5 +20,6 @@
     },
     "supportedTargets": [
         "minecraft"
-    ]
+    ],
+    "version": "0.0.1"
 }
